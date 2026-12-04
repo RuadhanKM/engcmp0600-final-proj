@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+
+@import "@fontsource/comic-mono";
+@import "tailwindcss";
+
+@theme {
+  --font-comic: "Comic Mono", monospace;
+}
+
+@keyframes rainbow-hue {
+  0%, 100% { color: hsl(0, 100%, 85%); }    /* Vibrant Red */
+  16%      { color: hsl(45, 100%, 80%); }   /* Bright Yellow-Orange */
+  33%      { color: hsl(120, 100%, 80%); }  /* Neon Green */
+  50%      { color: hsl(185, 100%, 80%); }  /* Electric Cyan */
+  66%      { color: hsl(265, 100%, 90%); }  /* Vivid Purple */
+  83%      { color: hsl(320, 100%, 85%); }
+}
