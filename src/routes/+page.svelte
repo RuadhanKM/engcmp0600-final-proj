@@ -1,7 +1,7 @@
 <script>
-    import Untitled from '../lib/assets/Untitled.gif'
-    import one from '../lib/assets/1.png'
-    import two from '../lib/assets/2.png'
+    import Untitled from '#lib/assets/Untitled.gif'
+    import one from '#lib/assets/1.png'
+    import two from '#lib/assets/2.png'
     import Section from "../components/Section.svelte";
     
 </script>
@@ -16,7 +16,7 @@
         <a href="#contact">Contact</a>
     </nav>
 
-    <Section class="bg-[url('src/lib/assets/favicon.png')] bg-size-[auto_100%] bg-left bg-no-repeat" id="hero" index='0'>
+    <Section class="bg-[url('#lib/assets/favicon.png')] bg-size-[auto_100%] bg-left bg-no-repeat" id="hero" index='0'>
         <div class="w-full h-full flex bg-[linear-gradient(to_right,rgba(30,58,138,0.85),rgba(59,130,246,0.4))] text-amber-50 py-72 px-20">
             <h1 class="text-8xl self-end">Welcome to Ruadhan's portfolio</h1>
         </div>
